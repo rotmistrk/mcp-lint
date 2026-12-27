@@ -6,7 +6,7 @@
 *.test
 
 # Rust
-/rs/target/
+/rs/target
 
 # TypeScript
 /ts/node_modules/
